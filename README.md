@@ -2,40 +2,52 @@
 
 A modern React-based media search application that allows users to discover and explore GIFs, Stickers, Photos, and Videos through a clean and responsive interface.
 
-## 🚀 Features
+## 🚀 Live Demo
 
-- 🔍 Search media instantly using keywords
-- 🎞 Browse GIFs from the Giphy API
-- 😄 Explore animated Stickers
+🔗 Paste your deployed project link here
+
+---
+
+## 📖 About The Project
+
+Media Search App is a React application that integrates with the Giphy API to provide users with an interactive media browsing experience. Users can search and explore different types of media content including GIFs, Stickers, Photos, and Videos from a single platform.
+
+## ✨ Features
+
+- 🔍 Search media using keywords
+- 🎞 Explore GIFs
+- 😄 Browse Stickers
 - 📸 View Photos
-- 🎥 Watch Videos directly in the application
-- ⚡ Fast and responsive user experience
-- 🎨 Clean UI built with Tailwind CSS
-- 📱 Responsive design for desktop and mobile devices
+- 🎥 Watch Videos
+- ⚡ Fast and responsive interface
+- 🎨 Modern UI with Tailwind CSS
+- 📱 Mobile-friendly design
 
 ## 🛠 Tech Stack
 
 - React.js
 - Tailwind CSS
 - JavaScript (ES6+)
-- Giphy API
 - Vite
+- Giphy API
 
 ## 📸 Screenshots
 
-Add your screenshots here after deployment.
+Add your project screenshots here.
+
+---
 
 ## 📂 Project Structure
 
 ```bash
 src/
 ├── components/
-│   ├── Navbar.jsx
 │   ├── ResultCard.jsx
-│   └── SearchBar.jsx
-├── pages/
+│   ├── SearchBar.jsx
+│   └── Navbar.jsx
 ├── App.jsx
-└── main.jsx
+├── main.jsx
+└── assets/
 ```
 
 ## ⚙️ Installation
@@ -43,10 +55,10 @@ src/
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/media-search-app.git
+git clone https://github.com/pallavi-6676/media-search-app.git
 ```
 
-Navigate to the project:
+Move into the project directory:
 
 ```bash
 cd media-search-app
@@ -58,46 +70,32 @@ Install dependencies:
 npm install
 ```
 
-Start the development server:
-
-```bash
-npm run dev
-```
-
-## 🔑 Environment Variables
-
-Create a `.env` file in the root directory:
+Create a `.env` file:
 
 ```env
 VITE_GIPHY_API_KEY=YOUR_API_KEY
 ```
 
-## 🎯 Future Improvements
+Run the development server:
 
-- Infinite scrolling
-- Download media functionality
-- Favorites collection
-- Dark/Light mode
-- Trending media section
-- Search history
-- User authentication
+```bash
+npm run dev
+```
 
-## 🌐 Deployment
+## 🎯 Future Enhancements
 
-The project can be deployed on:
+- Infinite Scrolling
+- Download Media
+- Favorites System
+- Trending Content Section
+- Search History
+- Dark Mode Support
 
-- Vercel
-- Netlify
-- GitHub Pages
+## 👨‍💻 Author
 
-## 🤝 Contributing
+**Pallavi Sarovar**
 
-Contributions, issues, and feature requests are welcome.
-
-## 📄 License
-
-This project is licensed under the MIT License.
 
 ---
 
-⭐ If you like this project, consider giving it a star on GitHub.
+Built with React and Tailwind CSS.
