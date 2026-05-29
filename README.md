@@ -1,16 +1,103 @@
-# React + Vite
+# 🎬 Media Search App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React-based media search application that allows users to discover and explore GIFs, Stickers, Photos, and Videos through a clean and responsive interface.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🔍 Search media instantly using keywords
+- 🎞 Browse GIFs from the Giphy API
+- 😄 Explore animated Stickers
+- 📸 View Photos
+- 🎥 Watch Videos directly in the application
+- ⚡ Fast and responsive user experience
+- 🎨 Clean UI built with Tailwind CSS
+- 📱 Responsive design for desktop and mobile devices
 
-## React Compiler
+## 🛠 Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- Tailwind CSS
+- JavaScript (ES6+)
+- Giphy API
+- Vite
 
-## Expanding the ESLint configuration
+## 📸 Screenshots
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Add your screenshots here after deployment.
+
+## 📂 Project Structure
+
+```bash
+src/
+├── components/
+│   ├── Navbar.jsx
+│   ├── ResultCard.jsx
+│   └── SearchBar.jsx
+├── pages/
+├── App.jsx
+└── main.jsx
+```
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/media-search-app.git
+```
+
+Navigate to the project:
+
+```bash
+cd media-search-app
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## 🔑 Environment Variables
+
+Create a `.env` file in the root directory:
+
+```env
+VITE_GIPHY_API_KEY=YOUR_API_KEY
+```
+
+## 🎯 Future Improvements
+
+- Infinite scrolling
+- Download media functionality
+- Favorites collection
+- Dark/Light mode
+- Trending media section
+- Search history
+- User authentication
+
+## 🌐 Deployment
+
+The project can be deployed on:
+
+- Vercel
+- Netlify
+- GitHub Pages
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome.
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+⭐ If you like this project, consider giving it a star on GitHub.
