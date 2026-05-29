@@ -4,7 +4,7 @@ A modern React-based media search application that allows users to discover and 
 
 ## 🚀 Live Demo
 
-🔗 Paste your deployed project link here
+🔗 [ live-link](https://react-media-search.vercel.app/)
 
 ---
 
